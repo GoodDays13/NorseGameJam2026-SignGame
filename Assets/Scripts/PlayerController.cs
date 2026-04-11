@@ -7,7 +7,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float speed = 10f;
     [SerializeField] private float acceleration = 15f;
     [SerializeField] private float decel = 20f;
-    [SerializeField] private float grav = -8f;
+    //[SerializeField] private float grav = -8f;
     [SerializeField] private float jumpSpeed = 6.5f;
     [SerializeField] private LayerMask groundMask;
 
@@ -41,9 +41,7 @@ public class PlayerController : MonoBehaviour
         {
             newXSpeed = Mathf.MoveTowards(currentXSpeed, targetSpeed, decel * Time.deltaTime);
         }
-
-        //Debug.Log(newXSpeed);
-
+        
         if (!IsGrounded())
         {
             acceleration = 8f;
@@ -54,8 +52,6 @@ public class PlayerController : MonoBehaviour
             acceleration = 15f;
             decel = 20f;
         }
-
-        Debug.Log(jumpSpeed);
 
         _rb.linearVelocity = new Vector3(newXSpeed, _rb.linearVelocity.y, 0);
     }

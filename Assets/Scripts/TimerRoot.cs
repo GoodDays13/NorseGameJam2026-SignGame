@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class TimerRoot : MonoBehaviour
 {
-    private float seconds = 0;
+    private int seconds = 0;
     private float milliSeconds = 0f;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -17,7 +17,7 @@ public class TimerRoot : MonoBehaviour
 
         if (milliSeconds > 1f)
         {
-            seconds += milliSeconds;
+            seconds += (int)milliSeconds;
             milliSeconds = 0;
         }
 
