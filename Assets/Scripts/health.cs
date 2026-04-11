@@ -1,5 +1,4 @@
 using UnityEngine;
-//get the HUD class;
 
 public class health : MonoBehaviour
 {
