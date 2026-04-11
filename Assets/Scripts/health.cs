@@ -12,8 +12,12 @@ public class health : MonoBehaviour
         healthPoints = healthPoints - 1;
         //placeholder function: update health HUD
         if (healthPoints == 0) { 
-            Die()
+            Die();
         }
+    }
+    public int getHealthPoints()
+    {
+        return healthPoints;
     }
     public void Restart()
     {
