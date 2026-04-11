@@ -16,6 +16,7 @@ public class PlayerController : MonoBehaviour
     private InputAction _moveAction;
     private InputAction _jumpAction;
     private ClimbZone _climbZone;
+    private bool _isClimbing;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -63,10 +64,8 @@ public class PlayerController : MonoBehaviour
             {
                 Jump();
             } 
-            else if (_climbZone)
-            {
-                Climb();
-            }
+        if (_jumpAction.IsPressed() || !IsGrounded())
+            Climb();
     }
 
     private void Jump()
@@ -76,7 +75,19 @@ public class PlayerController : MonoBehaviour
 
     private void Climb()
     {
+        if (_isClimbing)
+            return;
+        if (!_climbZone)
+            return;
+        
+        Vector3 distance = transform.position - _climbZone.transform.position;
+        if (Mathf.Abs(distance.x) > _climbZone.margin.x || Mathf.Abs(distance.y) > _climbZone.margin.y)
+            return;
+        
+        transform.position = _climbZone.transform.position;
+        _rb.isKinematic = true;
         animator.SetTrigger("Climb");
+        _isClimbing = true;
     }
 
     private bool IsGrounded()
@@ -91,5 +102,13 @@ public class PlayerController : MonoBehaviour
     public void SetClimbZone(ClimbZone zone)
     {
         _climbZone = zone;
+    }
+
+    public void OnClimbEnd()
+    {
+        if (_climbZone != null)
+            transform.position = _climbZone.destination.position;
+        _rb.isKinematic = false;
+        _isClimbing = false;
     }
 }
