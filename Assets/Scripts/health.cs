@@ -7,7 +7,7 @@ public class health : MonoBehaviour
     {
         healthPoints = 3;
     }
-    void GetHurt()
+    public void GetHurt()
     {
         healthPoints = healthPoints - 1;
         //placeholder function: update health HUD
@@ -15,12 +15,12 @@ public class health : MonoBehaviour
             Die()
         }
     }
-    void Restart()
+    public void Restart()
     {
         //reset hp
         healthPoints = 3;
     }
-    void Die()
+    public void Die()
     {
         //replace with line to turn on the death HUD
     }
