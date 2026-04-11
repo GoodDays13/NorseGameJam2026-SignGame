@@ -7,7 +7,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float speed = 10f;
     [SerializeField] private float acceleration = 15f;
     [SerializeField] private float decel = 20f;
-    //[SerializeField] private float grav = -8f;
+    [SerializeField] private float airAccelFactor = 0.5f;
     [SerializeField] private float jumpSpeed = 6.5f;
     [SerializeField] private LayerMask groundMask;
 
@@ -32,27 +32,24 @@ public class PlayerController : MonoBehaviour
         float currentXSpeed = _rb.linearVelocity.x;
         //Determine when to accelerate or decelerate
         float newXSpeed;
-
-        if (_moveAction.ReadValue<Vector2>().x != 0)
-        {
-            newXSpeed = Mathf.MoveTowards(currentXSpeed, targetSpeed, acceleration * Time.deltaTime);
-        }
-        else
-        {
-            newXSpeed = Mathf.MoveTowards(currentXSpeed, targetSpeed, decel * Time.deltaTime);
-        }
-        
+        float realAccel = acceleration;
+        float realDecel = decel;
+ 
         if (!IsGrounded())
         {
-            acceleration = 8f;
-            decel = 8f;
+            realAccel *= airAccelFactor;
+            realDecel *= airAccelFactor;
+        }
+ 
+        if (_moveAction.ReadValue<Vector2>().x != 0)
+        {
+            newXSpeed = Mathf.MoveTowards(currentXSpeed, targetSpeed, realAccel * Time.deltaTime);
         }
         else
         {
-            acceleration = 15f;
-            decel = 20f;
+            newXSpeed = Mathf.MoveTowards(currentXSpeed, targetSpeed, realDecel * Time.deltaTime);
         }
-
+       
         _rb.linearVelocity = new Vector3(newXSpeed, _rb.linearVelocity.y, 0);
     }
 
