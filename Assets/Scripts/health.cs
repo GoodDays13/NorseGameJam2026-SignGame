@@ -13,12 +13,16 @@ public class health : MonoBehaviour
         healthPoints = healthPoints - 1;
         //placeholder function: update health HUD
         if (healthPoints == 0) { 
-            //placeholder function: death function here
+            Die()
         }
     }
     void Restart()
     {
         //reset hp
         healthPoints = 3;
+    }
+    void Die()
+    {
+        //replace with line to turn on the death HUD
     }
 }
