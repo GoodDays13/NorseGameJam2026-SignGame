@@ -64,7 +64,7 @@ public class PlayerController : MonoBehaviour
             {
                 Jump();
             } 
-        if (_jumpAction.IsPressed() || !IsGrounded())
+        if (_jumpAction.IsPressed() && !IsGrounded())
             Climb();
     }
 
