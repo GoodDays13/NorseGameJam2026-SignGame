@@ -1,9 +1,10 @@
 using UnityEngine;
 
-public class Bird: MonoBehaviour
+public class MovingObstacle: MonoBehaviour
 {
-    public GameObject camera, player;
+    public GameObject camera;
     private Rigidbody _rbBird;
+    //[SerializeField] private Rigidbody player;
     [SerializeField] private bool left;
     private bool cameraInView = false;
 
@@ -13,11 +14,6 @@ public class Bird: MonoBehaviour
     {
         _rbBird = GetComponent<Rigidbody>();
     }
-
-    /*void FixedUpdate()
-    {
-        collideWithPlayer();
-    }*/
 
     // Update is called once per frame
     void Update()
@@ -59,7 +55,11 @@ public class Bird: MonoBehaviour
         if (collision.gameObject.CompareTag("Player"))
         {
             playerHealth.GetHurt();
-            Debug.Log(playerHealth.getHealthPoints());
+        }
+
+        if (collision.gameObject.CompareTag("ReversePoint"))
+        {
+            left = !left;
         }
     }
 }

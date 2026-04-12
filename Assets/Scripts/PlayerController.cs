@@ -8,7 +8,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float acceleration = 15f;
     [SerializeField] private float decel = 20f;
     [SerializeField] private float airAccelFactor = 0.5f;
-    [SerializeField] private float jumpSpeed = 6.5f;
+    [SerializeField] private float jumpSpeed = 8f;
     [SerializeField] private LayerMask groundMask;
     [SerializeField] private Animator animator;
 
@@ -48,11 +48,11 @@ public class PlayerController : MonoBehaviour
             realDecel *= airAccelFactor;
         }
  
-        if (_moveAction.ReadValue<Vector2>().x != 0)
+        if (_moveAction.ReadValue<Vector2>().x != 0) //Things are being pressed to move...
         {
             newXSpeed = Mathf.MoveTowards(currentXSpeed, targetSpeed, realAccel * Time.deltaTime);
         }
-        else
+        else //..or they're not
         {
             newXSpeed = Mathf.MoveTowards(currentXSpeed, targetSpeed, realDecel * Time.deltaTime);
         }
