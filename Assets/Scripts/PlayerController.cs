@@ -10,10 +10,13 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float airAccelFactor = 0.5f;
     [SerializeField] private float jumpSpeed = 6.5f;
     [SerializeField] private LayerMask groundMask;
+    [SerializeField] private Animator animator;
 
     private Rigidbody _rb;
     private InputAction _moveAction;
     private InputAction _jumpAction;
+    private ClimbZone _climbZone;
+    private bool _isClimbing;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -51,17 +54,40 @@ public class PlayerController : MonoBehaviour
         }
        
         _rb.linearVelocity = new Vector3(newXSpeed, _rb.linearVelocity.y, 0);
+        animator.SetFloat("velocityY", _rb.linearVelocity.y);
     }
 
     void Update()
     {
-        if (_jumpAction.WasPressedThisFrame() && IsGrounded())
-            Jump();
+        if (_jumpAction.WasPressedThisFrame())
+            if (IsGrounded())
+            {
+                Jump();
+            } 
+        if (_jumpAction.IsPressed() && !IsGrounded())
+            Climb();
     }
 
     private void Jump()
     {
         _rb.linearVelocity = new Vector3(_rb.linearVelocity.x, jumpSpeed, 0);
+    }
+
+    private void Climb()
+    {
+        if (_isClimbing)
+            return;
+        if (!_climbZone)
+            return;
+        
+        Vector3 distance = transform.position - _climbZone.transform.position;
+        if (Mathf.Abs(distance.x) > _climbZone.margin.x || Mathf.Abs(distance.y) > _climbZone.margin.y)
+            return;
+        
+        transform.position = _climbZone.transform.position;
+        _rb.isKinematic = true;
+        animator.SetTrigger("Climb");
+        _isClimbing = true;
     }
 
     private bool IsGrounded()
@@ -71,5 +97,18 @@ public class PlayerController : MonoBehaviour
             transform.localScale / 2.0f - 0.01f * Vector3.one,
             Quaternion.identity, 
             groundMask);
+    }
+
+    public void SetClimbZone(ClimbZone zone)
+    {
+        _climbZone = zone;
+    }
+
+    public void OnClimbEnd()
+    {
+        if (_climbZone != null)
+            transform.position = _climbZone.destination.position;
+        _rb.isKinematic = false;
+        _isClimbing = false;
     }
 }
