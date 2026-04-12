@@ -10,6 +10,7 @@ public class health : MonoBehaviour
     public void GetHurt()
     {
         healthPoints = healthPoints - 1;
+        Debug.Log(healthPoints);
         //placeholder function: update health HUD
         if (healthPoints == 0) { 
             Die();
