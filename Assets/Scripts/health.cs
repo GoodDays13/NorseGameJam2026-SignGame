@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class health : MonoBehaviour
 {
@@ -10,7 +11,6 @@ public class health : MonoBehaviour
     public void GetHurt()
     {
         healthPoints = healthPoints - 1;
-        Debug.Log(healthPoints);
         //placeholder function: update health HUD
         if (healthPoints == 0) { 
             Die();
@@ -28,5 +28,6 @@ public class health : MonoBehaviour
     public void Die()
     {
         //replace with line to turn on the death HUD
+        SceneManager.LoadScene("MainMenu", LoadSceneMode.Single);
     }
 }

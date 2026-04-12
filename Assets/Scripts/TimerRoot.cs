@@ -20,7 +20,20 @@ public class TimerRoot : MonoBehaviour
             seconds += (int)milliSeconds;
             milliSeconds = 0;
         }
+    }
 
-        Debug.Log(seconds);
+    public int getSeconds()
+    {
+        return seconds % 60;
+    }
+
+    public int getMinutes()
+    {
+        return seconds / 60;
+    }
+
+    public int getMilliseconds()
+    {
+        return (int)(milliSeconds * 100);
     }
 }

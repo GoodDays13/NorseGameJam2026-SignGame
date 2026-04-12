@@ -103,6 +103,7 @@ GameObject:
   - component: {fileID: 3974780914832547974}
   - component: {fileID: 2039930648425460729}
   - component: {fileID: 2022650453900192331}
+  - component: {fileID: 253964138491917520}
   - component: {fileID: 2021919334193090909}
   m_Layer: 0
   m_Name: Player
@@ -192,11 +193,23 @@ MonoBehaviour:
   acceleration: 15
   decel: 20
   airAccelFactor: 0.5
-  jumpSpeed: 6.5
+  jumpSpeed: 8
   groundMask:
     serializedVersion: 2
     m_Bits: 8
   animator: {fileID: 2021919334193090909}
+--- !u!114 &253964138491917520
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7495612450390851446}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6b3a301a7fad684b8ce3d04804abbdc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::health
 --- !u!95 &2021919334193090909
 Animator:
   serializedVersion: 7
