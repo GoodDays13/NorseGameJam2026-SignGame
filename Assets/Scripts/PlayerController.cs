@@ -13,6 +13,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private Animator animator;
 
     private Rigidbody _rb;
+    private BoxCollider _collider;
     private InputAction _moveAction;
     private InputAction _jumpAction;
     private ClimbZone _climbZone;
@@ -24,6 +25,7 @@ public class PlayerController : MonoBehaviour
     void Start()
     {
         _rb = GetComponent<Rigidbody>();
+        _collider = GetComponent<BoxCollider>();
         var map = inputActionAsset.FindActionMap("Player");
         _moveAction = map.FindAction("Move");
         _jumpAction = map.FindAction("Jump");
@@ -41,13 +43,13 @@ public class PlayerController : MonoBehaviour
         float newXSpeed;
         float realAccel = acceleration;
         float realDecel = decel;
- 
+
         if (!IsGrounded())
         {
             realAccel *= airAccelFactor;
             realDecel *= airAccelFactor;
         }
- 
+
         if (_moveAction.ReadValue<Vector2>().x != 0) //Things are being pressed to move...
         {
             newXSpeed = Mathf.MoveTowards(currentXSpeed, targetSpeed, realAccel * Time.deltaTime);
@@ -56,9 +58,10 @@ public class PlayerController : MonoBehaviour
         {
             newXSpeed = Mathf.MoveTowards(currentXSpeed, targetSpeed, realDecel * Time.deltaTime);
         }
-       
+
         _rb.linearVelocity = new Vector3(newXSpeed, _rb.linearVelocity.y, 0);
         animator.SetFloat("velocityY", _rb.linearVelocity.y);
+        animator.SetFloat("speedX", Mathf.Abs(_rb.linearVelocity.x));
     }
 
     void Update()
@@ -75,7 +78,7 @@ public class PlayerController : MonoBehaviour
             if (IsGrounded())
             {
                 Jump();
-            } 
+            }
         if (_jumpAction.IsPressed() && !IsGrounded())
             Climb();
     }
@@ -95,11 +98,11 @@ public class PlayerController : MonoBehaviour
             return;
         if (!_climbZone.left && transform.localScale.x < 0)
             return;
-        
+
         Vector3 distance = transform.position - _climbZone.transform.position;
         if (Mathf.Abs(distance.x) > _climbZone.margin.x || Mathf.Abs(distance.y) > _climbZone.margin.y)
             return;
-        
+
         transform.position = _climbZone.transform.position;
         _rb.isKinematic = true;
         animator.SetTrigger("Climb");
@@ -109,9 +112,9 @@ public class PlayerController : MonoBehaviour
     private bool IsGrounded()
     {
         return Physics.CheckBox(
-            transform.position + Vector3.down * 0.02f, 
-            _defaultScale / 2.0f - 0.01f * Vector3.one,
-            Quaternion.identity, 
+            transform.position + Vector3.down * 0.02f,
+            _collider.bounds.extents - 0.01f * Vector3.one,
+            Quaternion.identity,
             groundMask);
     }
 

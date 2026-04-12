@@ -1,0 +1,1972 @@
+fileFormatVersion: 2
+guid: b0fbf6ecedf69a45cb62cc61456ec83e
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sign_guy_sprites_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 3487
+        width: 152
+        height: 269
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e4977789b68114d1b15276f44cee23e
+      internalID: 999329007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_1
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 3508
+        width: 170
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4ca5c8d1add9b08e9be224e2d77af07
+      internalID: 173626019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_2
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 3541
+        width: 218
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5208a58e9392bbcdaded383f194adb9
+      internalID: 1606538859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_4
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 3415
+        width: 315
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c36c989e9f4f91a4d9c9f402ec0f99ad
+      internalID: 1263329714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_5
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 3045
+        width: 83
+        height: 307
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 785768d72f8fdb8fc883a44abc3b041b
+      internalID: -679436658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_6
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 3045
+        width: 81
+        height: 307
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 922c42ff75fc948ea80063d1c863c59a
+      internalID: -97859428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_14
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 2553
+        width: 124
+        height: 309
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8702c7705fa8c3af8a351636c4f6f11a
+      internalID: -204898207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_15
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 2568
+        width: 111
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f4e68740d5a3f9559740603adb2f5a6
+      internalID: -1811691944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_16
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 2568
+        width: 104
+        height: 316
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3bde8a1e90279ed6b889fce88f6b6f7
+      internalID: 990612426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_17
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 2595
+        width: 117
+        height: 311
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45c3053107d74a47aa3fc345ac1cf007
+      internalID: -1388504964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_18
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 2618
+        width: 107
+        height: 338
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 301ef22ebcf4735b4a957260bb9c8280
+      internalID: -394224829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_19
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 2666
+        width: 115
+        height: 344
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44612959a2a54da9daed606a74ebd28e
+      internalID: 951490472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_20
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 2677
+        width: 128
+        height: 353
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 035b80de1b7a535dc8cf25547eda800c
+      internalID: -584747094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_21
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 2690
+        width: 120
+        height: 333
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e121086d7b017013a32512c359c7f74
+      internalID: 1218552206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_22
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 2703
+        width: 139
+        height: 309
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 776f8962a3b3a2eb7a91f45dc0feb0c2
+      internalID: 682091294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_23
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 2645
+        width: 193
+        height: 321
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bf81cdcdde8dd2208922ff8d74c2fcf
+      internalID: -189241700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_24
+      rect:
+        serializedVersion: 2
+        x: 1876
+        y: 2623
+        width: 229
+        height: 293
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8784f8d32728ae3f6af0e4deedfe5f78
+      internalID: 1350619434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_25
+      rect:
+        serializedVersion: 2
+        x: 2129
+        y: 2568
+        width: 224
+        height: 309
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dbbe70cfb84027628c4a8af2d7c922d
+      internalID: -1007872833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_28
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 2142
+        width: 256
+        height: 258
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85f341a4ddfb1064cad502ec43ed0cd1
+      internalID: -885435555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_29
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 2139
+        width: 256
+        height: 257
+      alignment: 9
+      pivot: {x: 0.48303473, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2cc5c6f97a717db689947172a8de5a6
+      internalID: -1896755494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_30
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 2138
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44910383, y: 0.50848293}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 655e222b9d3e6b480a0e9d15179beddc
+      internalID: -370624946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_31
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 2137
+        width: 256
+        height: 259
+      alignment: 9
+      pivot: {x: 0.35, y: 0.5083847}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cdf378653378eb58804ea5cd7c738df
+      internalID: -1702115051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_32
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 2137
+        width: 160
+        height: 257
+      alignment: 9
+      pivot: {x: 0.12173309, y: 0.5009994}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bb49ea0200e0821a984d95a088ab134
+      internalID: -24948907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_33
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 2137
+        width: 158
+        height: 260
+      alignment: 9
+      pivot: {x: 0.10970567, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 197dfe30e17aa761396eee9568a1f27c
+      internalID: 606260450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_34
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 2137
+        width: 170
+        height: 264
+      alignment: 9
+      pivot: {x: 0.21307157, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dae010ab4ac008979b7a4775b3c7038e
+      internalID: 1728960587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_35
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 2138
+        width: 193
+        height: 265
+      alignment: 9
+      pivot: {x: 0.29, y: 0.50722474}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f376fa5021ba632b9597d1defafd6ab
+      internalID: -1382059577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_36
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 2138
+        width: 209
+        height: 265
+      alignment: 9
+      pivot: {x: 0.37, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6874de35a6f1875239b28684a22970d9
+      internalID: 1662761649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_37
+      rect:
+        serializedVersion: 2
+        x: 2220
+        y: 2140
+        width: 220
+        height: 267
+      alignment: 9
+      pivot: {x: 0.33, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b772fe4a3cff981429276b84c6f2189e
+      internalID: 457952042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_38
+      rect:
+        serializedVersion: 2
+        x: 2481
+        y: 2168
+        width: 235
+        height: 239
+      alignment: 9
+      pivot: {x: 0.46303815, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d918843d6f81fa33884821c545e2312
+      internalID: 2077140015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_39
+      rect:
+        serializedVersion: 2
+        x: 2784
+        y: 2153
+        width: 257
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26e700558491c33ecbf35d06ea6eb76d
+      internalID: 680567696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_40
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1815
+        width: 257
+        height: 259
+      alignment: 9
+      pivot: {x: 0.46, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d616ed0876edb2381ad3eca408ce9834
+      internalID: 1781339339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_41
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1813
+        width: 249
+        height: 257
+      alignment: 9
+      pivot: {x: 0.44, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5983f2031100a2de0a90036dac211dad
+      internalID: 525596906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_42
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 1813
+        width: 198
+        height: 255
+      alignment: 9
+      pivot: {x: 0.26, y: 0.49999952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59273739262c4ee2795b9c8764fbcda2
+      internalID: 462293638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_43
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 1811
+        width: 167
+        height: 257
+      alignment: 9
+      pivot: {x: 0.16171977, y: 0.49999905}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 257833224a6acca27a9ce9f1d136770d
+      internalID: 572239552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_44
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 1811
+        width: 161
+        height: 259
+      alignment: 9
+      pivot: {x: 0.13555036, y: 0.49998444}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65760ce6ca5167124973848cbcacc43a
+      internalID: -1418100339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_45
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 1813
+        width: 159
+        height: 261
+      alignment: 9
+      pivot: {x: 0.1582062, y: 0.49999908}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 323fbdec124419f509a2ae6d498b5331
+      internalID: 1495986994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_46
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 1813
+        width: 172
+        height: 262
+      alignment: 9
+      pivot: {x: 0.28525063, y: 0.5082877}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3316620b1fe307d185ee305ac6017ee
+      internalID: 1422224142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_47
+      rect:
+        serializedVersion: 2
+        x: 1759
+        y: 1813
+        width: 192
+        height: 264
+      alignment: 9
+      pivot: {x: 0.36402702, y: 0.49999908}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df72cbcd6407f041bab8cb3b08c8d95d
+      internalID: -2109000232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_48
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 1815
+        width: 209
+        height: 264
+      alignment: 9
+      pivot: {x: 0.44804826, y: 0.50822586}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10ad328e30a01c7838e2170d14141b9e
+      internalID: -934962448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_49
+      rect:
+        serializedVersion: 2
+        x: 2233
+        y: 1816
+        width: 220
+        height: 265
+      alignment: 9
+      pivot: {x: 0.44077593, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ad74bf134dfaa093aad0f9c511382aa
+      internalID: 928493181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_50
+      rect:
+        serializedVersion: 2
+        x: 2492
+        y: 1844
+        width: 235
+        height: 239
+      alignment: 9
+      pivot: {x: 0.463, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a02dc616d78a41de9e742e96545f657
+      internalID: -1589332109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_51
+      rect:
+        serializedVersion: 2
+        x: 2771
+        y: 1828
+        width: 259
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3af8da0088b92f85b3f0423f0cd28d3
+      internalID: -91212548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_52
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1461
+        width: 210
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa8f640ff93b9623cb133870727facc2
+      internalID: 1421958039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_63
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1065
+        width: 116
+        height: 309
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db114176ed458294ea2ce7940df823d6
+      internalID: -188584479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_64
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 1063
+        width: 130
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 232ec6aa50dd9e1a4a61b3e1cf65e87e
+      internalID: 949375559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_65
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 1065
+        width: 157
+        height: 309
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d454e3a2af4b0d5c2961a930ba996369
+      internalID: -274290678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_66
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 1065
+        width: 197
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d02bafe4c48adce0181003ddd4029eff
+      internalID: 686944493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_67
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 1063
+        width: 200
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76f88146064c4f70691f59a514958cce
+      internalID: 1331111092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_68
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 1065
+        width: 198
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8009b0c4d2a8d7de59bc59817db9936b
+      internalID: 328328275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_69
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 1063
+        width: 179
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c6d2a6a3dc0f87a490b2f11e567f6b6
+      internalID: 1057899633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_70
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 1063
+        width: 146
+        height: 306
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d69fbcbd35f9df40889ff008192b2c09
+      internalID: -1984432189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_71
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 1065
+        width: 115
+        height: 307
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 571364419a339acfd805393041c30468
+      internalID: -135727003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_72
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 1065
+        width: 115
+        height: 309
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03878a3a793292617ac05af8bd122880
+      internalID: -1223654089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_73
+      rect:
+        serializedVersion: 2
+        x: 2177
+        y: 1063
+        width: 130
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 301bb08ee020167b1b0e600135793990
+      internalID: -531402745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_74
+      rect:
+        serializedVersion: 2
+        x: 2364
+        y: 1065
+        width: 157
+        height: 309
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bccb5acb328ab630795c9442287e5f1b
+      internalID: 582440045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_75
+      rect:
+        serializedVersion: 2
+        x: 2577
+        y: 1065
+        width: 198
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39657202408c35e74a9da541a15ed8a0
+      internalID: 549434189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_76
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 1063
+        width: 198
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 619b4001af047f0f9b230a23284a0675
+      internalID: -1100964021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_77
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 704
+        width: 198
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17b6992684703282f8fc72b1d1c31394
+      internalID: 871139067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_78
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 702
+        width: 179
+        height: 306
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a41a50eda65370db96ab05f33dba153
+      internalID: -1811747756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_79
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 702
+        width: 146
+        height: 307
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56815d50c40e95f428ea8c7ed646bd70
+      internalID: 480595554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_80
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 704
+        width: 86
+        height: 305
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c2406aa34c8bba28ab85a88d5e61845
+      internalID: -1872343535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_81
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 706
+        width: 115
+        height: 306
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4584f5cf80a107a05ac282eabbc4481f
+      internalID: 292109342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_83
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 397
+        width: 153
+        height: 219
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e3d98b44f087fc96a5a6e6b4d38ebcd
+      internalID: 2143425902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_84
+      rect:
+        serializedVersion: 2
+        x: 1861
+        y: 388
+        width: 153
+        height: 262
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07d5da9d1969d79fd85d73a7c795fb25
+      internalID: -1079120036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_85
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 400
+        width: 151
+        height: 312
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 688ca41e0230694f2893bc03e12f7189
+      internalID: -879291494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_86
+      rect:
+        serializedVersion: 2
+        x: 2273
+        y: 432
+        width: 154
+        height: 339
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2671eaf24be956b63bfb9020e6a39a52
+      internalID: -2067894161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_87
+      rect:
+        serializedVersion: 2
+        x: 2501
+        y: 496
+        width: 178
+        height: 299
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebc23ea786d843d3a9d5b827fa36d9e1
+      internalID: 1672790867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_88
+      rect:
+        serializedVersion: 2
+        x: 2714
+        y: 575
+        width: 187
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1a387d7417aeb4e49353fccef1d6893
+      internalID: -1293693416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_89
+      rect:
+        serializedVersion: 2
+        x: 2955
+        y: 612
+        width: 207
+        height: 222
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a14b2958bb525049c99ae32c489983dc
+      internalID: 1596062513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_90
+      rect:
+        serializedVersion: 2
+        x: 3225
+        y: 602
+        width: 179
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d56da1dd8b81f806cbb2ec7583c633e5
+      internalID: -1817053371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_91
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 217
+        width: 124
+        height: 309
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d91f0955f4962cd408a357b6a39c2eea
+      internalID: 1643713308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_92
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 231
+        width: 113
+        height: 305
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 269dc2c79bf4af22c92db90ec2c78885
+      internalID: -2082445677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_93
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 231
+        width: 104
+        height: 316
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 699557246e15202b88e773c8e3a15479
+      internalID: 83406190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_94
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 258
+        width: 115
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a8541f7ccbb93fdd9d5dc8e05e36e75
+      internalID: 299794280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_95
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 293
+        width: 168
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 515faea8f58df1894bf5cba1dc6fecc7
+      internalID: 2032250135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_96
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 291
+        width: 154
+        height: 319
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c16e151a94f0ae7cfbfa55f368e46243
+      internalID: 1293090496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_97
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 349
+        width: 162
+        height: 261
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81f296a1b5bfe6d8e9190df1c9eb4891
+      internalID: 1644604761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_98
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 351
+        width: 162
+        height: 259
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5346ca4b7dd880b596ff4b2e3dd3071
+      internalID: 171412275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sign_guy_sprites_99
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 388
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1897af6493f23999b54d9dc9db9e74c
+      internalID: 1064324718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 572b66ac9bbbda7818541ffb7ccd9df0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":412.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      sign_guy_sprites_0: 999329007
+      sign_guy_sprites_1: 173626019
+      sign_guy_sprites_10: 1626051177
+      sign_guy_sprites_100: -1597036001
+      sign_guy_sprites_101: -887834697
+      sign_guy_sprites_11: -1423967415
+      sign_guy_sprites_12: 271919023
+      sign_guy_sprites_13: 1601047962
+      sign_guy_sprites_14: -204898207
+      sign_guy_sprites_15: -1811691944
+      sign_guy_sprites_16: 990612426
+      sign_guy_sprites_17: -1388504964
+      sign_guy_sprites_18: -394224829
+      sign_guy_sprites_19: 951490472
+      sign_guy_sprites_2: 1606538859
+      sign_guy_sprites_20: -584747094
+      sign_guy_sprites_21: 1218552206
+      sign_guy_sprites_22: 682091294
+      sign_guy_sprites_23: -189241700
+      sign_guy_sprites_24: 1350619434
+      sign_guy_sprites_25: -1007872833
+      sign_guy_sprites_26: -111810058
+      sign_guy_sprites_27: 235846383
+      sign_guy_sprites_28: -885435555
+      sign_guy_sprites_29: -1896755494
+      sign_guy_sprites_3: 944737793
+      sign_guy_sprites_30: -370624946
+      sign_guy_sprites_31: -1702115051
+      sign_guy_sprites_32: -24948907
+      sign_guy_sprites_33: 606260450
+      sign_guy_sprites_34: 1728960587
+      sign_guy_sprites_35: -1382059577
+      sign_guy_sprites_36: 1662761649
+      sign_guy_sprites_37: 457952042
+      sign_guy_sprites_38: 2077140015
+      sign_guy_sprites_39: 680567696
+      sign_guy_sprites_4: 1263329714
+      sign_guy_sprites_40: 1781339339
+      sign_guy_sprites_41: 525596906
+      sign_guy_sprites_42: 462293638
+      sign_guy_sprites_43: 572239552
+      sign_guy_sprites_44: -1418100339
+      sign_guy_sprites_45: 1495986994
+      sign_guy_sprites_46: 1422224142
+      sign_guy_sprites_47: -2109000232
+      sign_guy_sprites_48: -934962448
+      sign_guy_sprites_49: 928493181
+      sign_guy_sprites_5: -679436658
+      sign_guy_sprites_50: -1589332109
+      sign_guy_sprites_51: -91212548
+      sign_guy_sprites_52: 1421958039
+      sign_guy_sprites_53: 711924207
+      sign_guy_sprites_54: 1091476285
+      sign_guy_sprites_55: 325524031
+      sign_guy_sprites_56: -764317149
+      sign_guy_sprites_57: -396045264
+      sign_guy_sprites_58: 377625047
+      sign_guy_sprites_59: -1479822164
+      sign_guy_sprites_6: -97859428
+      sign_guy_sprites_60: 1009199546
+      sign_guy_sprites_61: 582419695
+      sign_guy_sprites_62: 355485398
+      sign_guy_sprites_63: -188584479
+      sign_guy_sprites_64: 949375559
+      sign_guy_sprites_65: -274290678
+      sign_guy_sprites_66: 686944493
+      sign_guy_sprites_67: 1331111092
+      sign_guy_sprites_68: 328328275
+      sign_guy_sprites_69: 1057899633
+      sign_guy_sprites_7: 886370939
+      sign_guy_sprites_70: -1984432189
+      sign_guy_sprites_71: -135727003
+      sign_guy_sprites_72: -1223654089
+      sign_guy_sprites_73: -531402745
+      sign_guy_sprites_74: 582440045
+      sign_guy_sprites_75: 549434189
+      sign_guy_sprites_76: -1100964021
+      sign_guy_sprites_77: 871139067
+      sign_guy_sprites_78: -1811747756
+      sign_guy_sprites_79: 480595554
+      sign_guy_sprites_8: -2124077917
+      sign_guy_sprites_80: -1872343535
+      sign_guy_sprites_81: 292109342
+      sign_guy_sprites_82: -266003404
+      sign_guy_sprites_83: 2143425902
+      sign_guy_sprites_84: -1079120036
+      sign_guy_sprites_85: -879291494
+      sign_guy_sprites_86: -2067894161
+      sign_guy_sprites_87: 1672790867
+      sign_guy_sprites_88: -1293693416
+      sign_guy_sprites_89: 1596062513
+      sign_guy_sprites_9: 655308075
+      sign_guy_sprites_90: -1817053371
+      sign_guy_sprites_91: 1643713308
+      sign_guy_sprites_92: -2082445677
+      sign_guy_sprites_93: 83406190
+      sign_guy_sprites_94: 299794280
+      sign_guy_sprites_95: 2032250135
+      sign_guy_sprites_96: 1293090496
+      sign_guy_sprites_97: 1644604761
+      sign_guy_sprites_98: 171412275
+      sign_guy_sprites_99: 1064324718
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
