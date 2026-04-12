@@ -17,6 +17,8 @@ public class PlayerController : MonoBehaviour
     private InputAction _jumpAction;
     private ClimbZone _climbZone;
     private bool _isClimbing;
+    private Vector3 _defaultScale;
+    private Vector3 _flippedScale;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -25,6 +27,8 @@ public class PlayerController : MonoBehaviour
         var map = inputActionAsset.FindActionMap("Player");
         _moveAction = map.FindAction("Move");
         _jumpAction = map.FindAction("Jump");
+        _defaultScale = transform.localScale;
+        _flippedScale = new Vector3(-_defaultScale.x, _defaultScale.y, _defaultScale.z);
     }
 
     // Update is called once per frame
@@ -59,6 +63,14 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
+        if (_rb.linearVelocity.x > 0)
+        {
+            transform.localScale = _defaultScale;
+        }
+        else if (_rb.linearVelocity.x < 0)
+        {
+            transform.localScale = _flippedScale;
+        }
         if (_jumpAction.WasPressedThisFrame())
             if (IsGrounded())
             {
@@ -79,6 +91,10 @@ public class PlayerController : MonoBehaviour
             return;
         if (!_climbZone)
             return;
+        if (_climbZone.left && transform.localScale.x > 0)
+            return;
+        if (!_climbZone.left && transform.localScale.x < 0)
+            return;
         
         Vector3 distance = transform.position - _climbZone.transform.position;
         if (Mathf.Abs(distance.x) > _climbZone.margin.x || Mathf.Abs(distance.y) > _climbZone.margin.y)
@@ -94,7 +110,7 @@ public class PlayerController : MonoBehaviour
     {
         return Physics.CheckBox(
             transform.position + Vector3.down * 0.02f, 
-            transform.localScale / 2.0f - 0.01f * Vector3.one,
+            _defaultScale / 2.0f - 0.01f * Vector3.one,
             Quaternion.identity, 
             groundMask);
     }
