@@ -6,11 +6,19 @@ public class Bird: MonoBehaviour
     private Rigidbody _rbBird;
     [SerializeField] private bool left;
     private bool cameraInView = false;
+
+    public health birdHealth;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         _rbBird = GetComponent<Rigidbody>();
+        Debug.Log(birdHealth.getHealthPoints());
     }
+
+    /*void FixedUpdate()
+    {
+        collideWithPlayer();
+    }*/
 
     // Update is called once per frame
     void Update()
@@ -20,7 +28,6 @@ public class Bird: MonoBehaviour
             MoveBird();
         else
             _rbBird.linearVelocity = new Vector3(0,0,0);
-        collideWithPlayer();
     }
 
     void MoveBird()
@@ -48,8 +55,10 @@ public class Bird: MonoBehaviour
         return result;
     }
 
-    void collideWithPlayer()
+    void OnCollisionEnter(Collision collision)
     {
-
+        Debug.Log("Collided with object");
+        _rbBird.linearVelocity = new Vector3((_rbBird.linearVelocity.x * -1),_rbBird.linearVelocity.y,0);
+        birdHealth.GetHurt();
     }
 }
