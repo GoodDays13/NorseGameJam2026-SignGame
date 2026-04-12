@@ -56,8 +56,11 @@ public class MovingObstacle: MonoBehaviour
         {
             playerHealth.GetHurt();
         }
+    }
 
-        if (collision.gameObject.CompareTag("ReversePoint"))
+    void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.CompareTag("ReversePoint"))
         {
             left = !left;
         }

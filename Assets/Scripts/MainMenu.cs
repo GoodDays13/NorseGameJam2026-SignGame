@@ -3,11 +3,11 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 public class MainMenu : MonoBehaviour
 {
-    public void PlayGame()
+    void PlayGame()
     {
         SceneManager.LoadScene("Level", LoadSceneMode.Single);
     }
-    public void QuitGame()
+    void QuitGame()
     {
         Application.Quit();
         Debug.Log("game quit");

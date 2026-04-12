@@ -28,6 +28,6 @@ public class health : MonoBehaviour
     public void Die()
     {
         //replace with line to turn on the death HUD
-        SceneManager.LoadScene("MainMenu", LoadSceneMode.Single);
+        SceneManager.LoadScene("GameOver", LoadSceneMode.Single);
     }
 }
